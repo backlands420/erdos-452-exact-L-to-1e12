@@ -1,0 +1,12 @@
+17c17
+< #define PMAX 450000ULL
+---
+> #define PMAX 1415000ULL
+19c19
+< #define BMAX 202500000000ULL   /* 450000^2 */
+---
+> #define BMAX 2002225000000ULL   /* 1415000^2 */
+27c27
+<     pp = malloc(sizeof(PP) * 200000); npp = 0;
+---
+>     pp = malloc(sizeof(PP) * 1000000); npp = 0;
